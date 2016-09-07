@@ -16,3 +16,14 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 > - No personal identifiers
 > - De-identified data from Federal studies may be used if the data has already been released publicly and there are no embargoes on data sharing
 > - When in doubt, consider using publicly available data for examples.
+
+### Process to create a new figure:
+
+1. Clone the viz-library repository.
+2. Document data source:
+   - Add entry in viz-library/data/README.md to specify name and source of dataset
+   - If data cannot be accessible via the web, save a csv file under viz-library/data with corresponding name
+3. Create new folder under relevant programming language folder (R-examples, SAS-examples, etc.)
+   - Folder naming involves the next available 3 digit number, plot type, and graphics library
+   - Example folder names: 001-density-lattice, 032-scatter-sgplot
+
