@@ -30,8 +30,11 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
    - Example folder names: 001-density-lattice, 032-scatter-sgplot
 4. Create folder files:
         - ***Code***: Code file has same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
+
         - ***Image***: Final image of the plot saved as a .PNG file.  Image file of plot has same name as parent folder.  
+
         - ***Tags***: Tags are saved within a .txt file.  File has name as parent folder except with "_tags" appended on the end (001-density-lattice_tags.txt).
+
         - ***README.md***: Figure documentation is saved as README.md.  Order of README:
               - Title
               - Author & date
