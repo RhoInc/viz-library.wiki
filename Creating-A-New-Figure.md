@@ -23,16 +23,20 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 1. Clone the viz-library repository.
 2. Document ***data*** source:
    - Add entry in viz-library/data/README.md to specify name and source of dataset
-   - If data cannot be accessible via the web, save a csv file under viz-library/data with corresponding name
+   - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
 3. Create new figure folder:
    - Place under relevant programming language folder (R-examples, SAS-examples, etc.)
    - Folder naming involves the next available 3 digit number, plot type, and graphics library
    - Example folder names: 001-density-lattice, 032-scatter-sgplot
 4. Create folder files:
-   - All files should be named identically as parent folder, except README.md
-        - ***Code***
-             - Fully reproducible 
-   - ***Image***
-   - ***Tags***
-   - ***README.md***
+        - ***Code***: Code file has same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
+        - ***Image***: Final image of the plot saved as a .PNG file.  Image file of plot has same name as parent folder.  
+        - ***Tags***: Tags are saved within a .txt file.  File has name as parent folder except with "_tags" appended on the end (001-density-lattice_tags.txt).
+        - ***README.md***: Figure documentation is saved as README.md.  Order of README:
+              - Title
+              - Author & date
+              - Image of plot 
+              - Description of plot
+              - Key features of plot (these should be commented in code)
+              - Code for plot
 
