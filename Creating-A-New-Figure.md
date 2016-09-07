@@ -29,8 +29,10 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
    - Folder naming involves the next available 3 digit number, plot type, and graphics library
    - Example folder names: 001-density-lattice, 032-scatter-sgplot
 4. Create folder files:
-   - ***Code***
-        - Full reprodicible 
+   - All files should be named identically as parent folder, except README.md
+        - ***Code***
+             - Fully reproducible 
+   - ***Image***
    - ***Tags***
    - ***README.md***
 
