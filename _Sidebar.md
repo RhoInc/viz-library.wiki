@@ -1,3 +1,3 @@
 [**Home**](Home)
 
-[**Creating New Figures**](Creating New Figures)
+[**Creating A New Figure**](Creating A New Figure)
