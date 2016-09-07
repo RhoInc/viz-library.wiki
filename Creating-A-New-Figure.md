@@ -9,7 +9,7 @@
 
 ### Data guidelines:
 
-Data sources should adhere to Rho's Open Source policy.  The Rho [Open Source data guidelines](https://github.com/RhoInc/open-source-handbook#data-guidelines) are as follows:
+Data sources should adhere to Rho's [Open Source data guidelines](https://github.com/RhoInc/open-source-handbook#data-guidelines):
 
 >No private or confidential data should be included in an open source project or it's associated examples. Guidelines include:
 > - No private or confidential data
