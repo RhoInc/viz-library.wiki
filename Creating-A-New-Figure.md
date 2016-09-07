@@ -38,8 +38,8 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
    - ***README.md***: Figure documentation is saved as README.md.  Order of README:
          - Title
          - Author & date
-         - Image of plot 
+         - Image of plot (direct pull from the PNG file)
          - Description of plot
-              - Key features of plot (these should be commented in code)
-              - Code for plot
+         - Key features of plot 
+         - Code for plot (direct copy/paste from the code file)
 
