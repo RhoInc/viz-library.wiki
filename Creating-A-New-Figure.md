@@ -30,6 +30,7 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
    - Example folder names: 001-density-lattice, 032-scatter-sgplot
 4. Create folder files:
    - ***Code***
+        - Full reprodicible 
    - ***Tags***
    - ***README.md***
 
