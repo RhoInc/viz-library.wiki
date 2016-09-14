@@ -10,7 +10,7 @@ Required content for each figure:
 4. ***Tags*** - A text file containing tags separated by commas
 5. ***README.md*** - Documentation for figure
 
-***Data guidelines**:
+*Data guidelines:
 Data sources should adhere to Rho's [Open Source data guidelines](https://github.com/RhoInc/open-source-handbook#data-guidelines):
 
 >No private or confidential data should be included in an open source project or it's associated examples. Guidelines include:
