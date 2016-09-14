@@ -24,7 +24,7 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 1. Clone the viz-library repository.
 
 2. Document ***data*** source:
-   - Add entry in viz-library/data/README.md to specify name and source of dataset
+   - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sources that we are using for the figures.
    - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
 
 3. Create new figure folder:
