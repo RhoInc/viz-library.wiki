@@ -30,7 +30,9 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 3. Create new figure folder:
    - Navigate to folder corresponding to relevant programming language folder (R-examples, SAS-examples, etc.)
    - Choose a folder name by combining the next available 3 digit number, plot type, and graphics library
-   - Example folder names: 001-density-lattice, 032-scatter-sgplot
+         - If you are creating an existing figure using a different library, you may reuse the folder number
+   - Example folder names: 001-density-lattice, 001-density-ggplot, 032-scatter-sgplot
+
 
 4. Create folder files:
    - *Code*: Save the code file and ensure it has the same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code sources data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
