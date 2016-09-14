@@ -23,23 +23,23 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 
 1. Clone the viz-library repository.
 
-2. Document ***data*** source:
-   - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sources that we are using for the figures.
+2. Document data source:
    - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
+   - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sets that we are using for the figures.
 
 3. Create new figure folder:
-   - Place under relevant programming language folder (R-examples, SAS-examples, etc.)
-   - Folder naming involves the next available 3 digit number, plot type, and graphics library
+   - Navigate to folder corresponding to relevant programming language folder (R-examples, SAS-examples, etc.)
+   - Choose a folder name by combining the next available 3 digit number, plot type, and graphics library
    - Example folder names: 001-density-lattice, 032-scatter-sgplot
 
 4. Create folder files:
-   - ***Code***: Code file has same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
+   - *Code*: Save the code file and ensure it has the same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code sources data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
 
-   - ***Image***: Final image of the plot saved as a .PNG file.  Image file of plot has same name as parent folder.  
+   - *Image*: Save the final image of the plot saved as a .PNG.  Image file should have the same name as parent folder.  
 
-   - ***Tags***: Tags are saved within a .txt file.  File has name as parent folder except with "_tags" appended on the end (001-density-lattice_tags.txt).
+   - *Tags*: List tags separated by commas within a .txt file.  Text file has name as parent folder except with "_tags" appended on the end (001-density-lattice_tags.txt).  Tags should be 1 or 2 word phrases that describe features of the plot.
 
-   - ***README.md***: Figure documentation is saved as README.md.  Order of README:
+   - *README.md*: Document figure within a markdown file called README.md.  Order of README:
          - Title
          - Author & date
          - Image of plot (direct pull from the PNG file)
