@@ -23,6 +23,8 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 
 1. Clone the viz-library repository.
 
+1b. If you are working on an R figure, open viz-library.Rproj and work within the project.
+
 2. Document data source:
    - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
    - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sets that we are using for the figures.
@@ -49,3 +51,4 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
          - Key features of plot 
          - Code for plot (direct copy/paste from the code file)
 
+5. Push your work to the repo.
