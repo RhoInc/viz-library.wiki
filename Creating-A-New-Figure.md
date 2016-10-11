@@ -21,9 +21,9 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 
 # Process to create a new figure:
 
-1. Clone the viz-library repository.
+1. Clone the viz-library repository. 
 
-1b. If you are working on an R figure, open viz-library.Rproj and work within the project.
+     1b. If you are working on an R figure, open viz-library.Rproj and work within the project.
 
 2. Document data source:
    - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
