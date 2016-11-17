@@ -1,6 +1,6 @@
 ## Process to create a new figure:
 
-1. Clone the viz-library repository. 
+1. Clone the viz-library repository.  Make a new branch. 
 
 2. Open viz-library.Rproj and work within the project.
 
@@ -23,4 +23,4 @@
    - Replace the figure dummy code with your own.
    - Save the R file, then run the full code.  **Be sure to save the file first.**
 
-6. Push your work to the repo.
+6. Push your work to the branch.  Create a new pull request.
