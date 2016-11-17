@@ -17,19 +17,10 @@
      createFigure('my-new-figure')
      ```
 
-5. Create folder files:
-   - *Code*: Save the code file and ensure it has the same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code sources data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
-
-   - *Image*: Save the final image of the plot saved as a .PNG.  Image file should have the same name as parent folder.  
-
-   - *Tags*: List tags separated by commas within a .txt file.  Text file has name as parent folder except with "_tags" appended on the end (001-density-lattice_tags.txt).  Tags should be 1 or 2 word phrases that describe features of the plot.
-
-   - *README.md*: Document figure within a markdown file called README.md.  Order of README:
-         - Title
-         - Author & date
-         - Image of plot (direct pull from the PNG file)
-         - Description of plot
-         - Key features of plot 
-         - Code for plot (direct copy/paste from the code file)
+5. Edit R file and generate PNG, tags, and README.md
+   - Navigate to your new folder, and open the R file.  
+   - Edit the yaml header
+   - Replace the figure dummy code with your own.
+   - Save the R file, then run the full code.  **Be sure to save the file first.**
 
 6. Push your work to the repo.
