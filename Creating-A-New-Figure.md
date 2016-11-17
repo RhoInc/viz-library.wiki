@@ -1,6 +1,6 @@
 ## Process to create a new figure:
 
-1. Clone the viz-library repository. 
+1. Clone the viz-library repository. Make a new branch.
 
 2. [R FIGURES ONLY:] If you are working on an R figure, open viz-library.Rproj and work within the project.
 
@@ -30,4 +30,4 @@
          - Key features of plot 
          - Code for plot (direct copy/paste from the code file)
 
-6. Push your work to the repo.
+6. Push your work to your branch and create a pull request.
