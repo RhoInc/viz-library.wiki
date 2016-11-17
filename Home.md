@@ -4,14 +4,12 @@ The purpose of this library is to showcase examples of statistical graphics crea
 
 Examples are fully reproducible, organized by programming language, and named based on plot type and plotting library.  
 
-# Overview
+# Required content for a figure
 
-A figure contribution consists of several pieces. The example should contain fully reproducible, commented code. 
-
-Required content for each figure:
+A figure contribution consists of several pieces: 
 
 1. ***Data**** - A dataset that is hosted on the web (on viz-library or other site)
-2. ***Code*** - Code used to create the figure from the *data* input
+2. ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
 3. ***Image*** - Final image (PNG)
 4. ***Tags*** - A text file containing tags separated by commas
 5. ***README.md*** - Documentation for figure
