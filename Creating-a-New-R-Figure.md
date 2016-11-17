@@ -12,10 +12,10 @@
    - Decide on a name for your figure.  Figure name can be multiple words separated by '-'.
    - Run the following code in your R console: 
 
-```r
-source('scripts/createFigure.R')
-createFigure('my-new-figure')
-```
+     ```r
+     source('scripts/createFigure.R')
+     createFigure('my-new-figure')
+     ```
 
 5. Create folder files:
    - *Code*: Save the code file and ensure it has the same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code sources data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
