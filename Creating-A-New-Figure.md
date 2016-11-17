@@ -1,4 +1,4 @@
-# Process to create a new figure:
+## Process to create a new figure:
 
 1. Clone the viz-library repository. 
 
