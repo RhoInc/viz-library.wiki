@@ -1,3 +1,3 @@
 [**Home**](Home)
 
-[**Creating A New R Figure**](Creating A New Figure)
+[**Creating A New Figure: General**](Creating A New Figure)
