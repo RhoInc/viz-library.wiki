@@ -5,7 +5,7 @@
 2. Open viz-library.Rproj and work within the project.
 
 3. Document data source:
-   - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
+   - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name.
    - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sets that we are using for the figures.
 
 4. Create new figure folder:
@@ -19,7 +19,7 @@
 
 5. Edit R file and generate PNG, tags, and README.md
    - Navigate to your new folder, and open the R file.  
-   - Edit the yaml header
+   - Edit the yaml header.
    - Replace the figure dummy code with your own.
    - Save the R file, then run the full code.  **Be sure to save the file first.**
 
