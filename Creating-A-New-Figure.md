@@ -4,18 +4,16 @@
 
 2. [R FIGURES ONLY:] If you are working on an R figure, open viz-library.Rproj and work within the project.
 
-3. Document data source:
-   - If data cannot be accessed via the web, save a csv file under viz-library/data with corresponding name
-   - Add entry in viz-library/data/README.md to specify name and source of dataset.  This is an ongoing list of data sets that we are using for the figures.
-
-4. Create new figure folder:
+3. Create new figure folder:
    - Navigate to folder corresponding to relevant programming language folder (R-examples, SAS-examples, etc.)
    - Choose a folder name by combining the next available 3 digit number, plot type, and graphics library
          - If you are creating an existing figure using a different library, you may reuse the folder number
    - Example folder names: 001-density-lattice, 001-density-ggplot, 032-scatter-sgplot
 
 
-5. Create folder files:
+4. Create folder files:
+   - *Data*: If data cannot be sourced from the web, save your data file in the folder.
+
    - *Code*: Save the code file and ensure it has the same name as parent folder. Code file extension reflects relevant programming software (.sas file, .R file, etc).  Code sources data from the web or from a graphics library. Code should be commented and indented appropriately.  Features highlighted by the README should be commented in the code. 
 
    - *Image*: Save the final image of the plot saved as a .PNG.  Image file should have the same name as parent folder.  
@@ -30,4 +28,4 @@
          - Key features of plot 
          - Code for plot (direct copy/paste from the code file)
 
-6. Push your work to your branch and create a pull request.
+5. Push your work to your branch and create a pull request.
