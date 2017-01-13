@@ -25,4 +25,4 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 
 ## Inspiration
 
-This library is inspired by the [R Graph Catalog](https://github.com/jennybc/r-graph-catalog).
+Some of the ideas behind this library are inspired by the [R Graph Catalog](https://github.com/jennybc/r-graph-catalog). We are also inspired by the beautiful graphics produced at Rho on a daily basis. 
