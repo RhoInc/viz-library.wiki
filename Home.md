@@ -22,3 +22,7 @@ Data sources should adhere to Rho's [Open Source data guidelines](https://github
 > - No personal identifiers
 > - De-identified data from Federal studies may be used if the data has already been released publicly and there are no embargoes on data sharing
 > - When in doubt, consider using publicly available data for examples.
+
+## Inspiration
+
+This library is inspired by the [R Graph Catalog](https://github.com/jennybc/r-graph-catalog).
