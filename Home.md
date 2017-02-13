@@ -9,10 +9,9 @@ Examples are fully reproducible, organized by programming language, and named ba
 Each example consists of several required pieces: 
 
 1. ***README.md*** -  Documentation for figure, using a [standard format](#readme format)
-2. ***Data*** - A public dataset that is hosted on the web (on viz-library or other site)
-3. ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
-4. ***License.md*** - License information for the figure. Rho's default is the MIT license. 
-5. ***Example Output*** saved as ***example.html*** or ***example.png*** - a file showing the final output of the example. 
+2. ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
+3. ***License.md*** - License information for the figure. Rho's default is the MIT license. 
+4. ***Example Output*** saved as ***example.html*** or ***example.png*** - a file showing the final output of the example. 
 
 The library combines these 5 to automatically generate: 
 
