@@ -16,7 +16,9 @@ The library uses these 4 files to automatically generate:
 
 - ***thumbnail.png*** - a thumbnail of the example output. 
 - ***index.html*** - A single page pulling all of the content above together in a single web page. 
- 
+
+Examples use publicly available data. We've got some commonly used public data sets saved in the project [here](https://github.com/RhoInc/viz-library/tree/master/examples/0000-sample-data). All examples are licensed under the [MIT license](https://github.com/RhoInc/viz-library/blob/master/LICENSE) unless specified in the example folder. 
+
 ## Inspiration
 
 Some of the ideas behind this library are inspired by the [R Graph Catalog](https://github.com/jennybc/r-graph-catalog), [gists](https://gist.github.com/) and the associated [blocks](https://bl.ocks.org/). We are also inspired by the beautiful graphics produced at Rho on a daily basis. 
