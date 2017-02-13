@@ -8,15 +8,15 @@ Examples are fully reproducible, organized by programming language, and named ba
 
 Each example consists of 6 files. Example owners must provide the following: 
 
-1. ***README.md*** -  Documentation for figure, using a [standard format](#readme format)
-2. ***License.md*** - License information for the figure. Rho's default is the MIT license. 
-3. ***Example Output*** saved as ***example.html*** or ***example.png*** - a file showing the final output of the example. 
-4. ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
+- ***README.md*** -  Documentation for figure, using a [standard format](#readme format)
+- ***License.md*** - License information for the figure. Rho's default is the MIT license. 
+- ***Example Output*** saved as ***example.html*** or ***example.png*** - a file showing the final output of the example. 
+- ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
 
 The library uses these 4 files to automatically generate: 
 
-5. ***thumbnail.png*** - a thumbnail of the example output. 
-6. ***index.html*** - A single page pulling all of the content above together in a single web page. 
+- ***thumbnail.png*** - a thumbnail of the example output. 
+- ***index.html*** - A single page pulling all of the content above together in a single web page. 
  
 ## Inspiration
 
