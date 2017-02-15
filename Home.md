@@ -6,16 +6,13 @@ Examples are fully reproducible, organized by programming language, and named ba
 
 # Creating a Figure
 
-Each example consists of 5 files. Example owners must provide the following: 
+Each example consists of 5 files.
 
 - ***README.md*** -  Documentation for figure using a [standard template]()
 - ***Example Output*** (saved as ***example.html*** or ***example.png***) - a file showing the final output of the example. 
 - ***Code*** - Fully reproducible, commented code used to create the figure from the *data* input
-
-The library uses these 4 files to automatically generate: 
-
-- ***thumbnail.png*** - a thumbnail of the example output. 
-- ***index.html*** - A single page pulling all of the content above together in a single web page. 
+- ***thumbnail.png*** - a thumbnail of the example output. Can be automatically generated. 
+- ***index.html*** - A single page pulling all of the content above together in a single web page. Can be automatically generated. 
 
 Examples use publicly available data. We've got some commonly used public data sets saved in the project [here](https://github.com/RhoInc/viz-library/tree/master/examples/0000-sample-data). All examples are licensed under the [MIT license](https://github.com/RhoInc/viz-library/blob/master/LICENSE) unless specified in the example folder. 
 
