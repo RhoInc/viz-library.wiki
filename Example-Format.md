@@ -63,4 +63,4 @@ A file pulling together all of the details about an example including the readme
 
 ##thumbnail.jpg
 
-A 200x100 pixel thumbnail for the examples home page. Will be created automatically from `example.png` exists and `thumbnail.png` does not. 
+A 200x100 pixel thumbnail for the examples home page. Will be created automatically an image file (.png or .jpg) exists and `thumbnail.png` does not. 
