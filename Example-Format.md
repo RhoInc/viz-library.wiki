@@ -1,5 +1,5 @@
 #Overview
-Requirements for each of the [5 components]() of an example is provided below. Once these requirements are met, an index.html file is created using the [build process](). 
+Requirements for each of the 5 components of an example is provided below. 
 
 #Example Requirements
 
@@ -32,6 +32,8 @@ For example, here is the header for [project 0001](https://github.com/RhoInc/viz
 
 **Tags:** density plot, lattice, r, groups, means, annotated, faceted  
 
+**Generate Index:** true
+
 [comment]: <> (---END OF HEADER---)
 
 ```
@@ -48,3 +50,11 @@ A single file containing the code to create the example should be saved in the f
 - r
 - js
 - sas
+
+##index.html
+
+A file pulling together all of the details about an example including the readme description, example output and code. Can be compiled by the example owner (just put `Generate Index: false` in the readme header) or created automatically when [building]() the viz library pages. 
+
+##thumbnail.jpg
+
+A 200x100 pixel thumbnail for the examples home page. Will be created automatically from `example.png` exists and `thumbnail.png` does not. 
