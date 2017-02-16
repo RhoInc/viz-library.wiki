@@ -2,7 +2,9 @@
 
 [**Example Format**](Example Format)
 
-[**Creating a New R Figure (semi Automated)**](Creating a New R Figure)
+[**Build Process**](Build Process)
 
-[**Creating a New Figure: General**](Creating a New Figure)
+**Creating Figures** - needs updates 
+- [Creating R Figures](Creating a New R Figure)
+- [Creating Other Figures](Creating a New Figures)
 
