@@ -33,6 +33,8 @@ For example, here is the header for [project 0001](https://github.com/RhoInc/viz
 
 **Data:** https://cdn.rawgit.com/RhoInc/viz-library/master/examples/0000-sample-data/ChickWeight.csv
 
+**Code:** 0001-density-lattice.R
+
 **Tags:** density plot, lattice, r, groups, means, annotated, faceted  
 
 [comment]: <> (---END OF HEADER---)
