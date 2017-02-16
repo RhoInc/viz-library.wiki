@@ -7,14 +7,17 @@ Requirements for each of the 5 components of an example is provided below.
 
 The readme.md file has the most strict requirements. Readme.md files in each example folder are required to use the header template described below. Additional information can be added beneath the header at the example owner's discretion. The standard header facilitates the automatic creation of the [index page](https://rhoinc.github.io/viz-library/) that allows users to browse all examples with filters on language, library, etc. 
 
-There are 6 required fields in the standard README.md header for a given example: 
+The readme is also used to automatically create an `index.html` file for each example. **This will overwrite an existing `index.html` file.** If you do *not* want the `index.html` file to be automatically created, just put the following line somewhere in the readme.md: `[comment]: <> (---NO AUTO INDEX---)`.
+
+There are 7 fields in the standard README.md header for a given example: 
 
 1. Title - Name of the example.
 2. Languages - Programming languages used.
 3. Libraries - Primary libraries used.
 4. Description - Short description.
 5. Data - location of the data file. 
-6. Tags - comma-separated list of tags. 
+6. Code - comma-separated list of source code files 
+7. Tags - comma-separated list of tags. 
 
 For example, here is the header for [project 0001](https://github.com/RhoInc/viz-library/blob/master/examples/0001-density-lattice/README.md)
 
