@@ -15,9 +15,10 @@ There are 7 fields in the standard README.md header for a given example:
 2. Languages - Programming languages used.
 3. Libraries - Primary libraries used.
 4. Description - Short description.
-5. Data - location of the data file. 
-6. Code - comma-separated list of source code files 
 7. Tags - comma-separated list of tags. 
+5. Data - location of the data file. 
+6. Code - comma-separated list of source code files.
+7. Results - location of the results file.
 
 For example, here is the header for [project 0001](https://github.com/RhoInc/viz-library/blob/master/examples/0001-density-lattice/README.md)
 
@@ -34,6 +35,8 @@ For example, here is the header for [project 0001](https://github.com/RhoInc/viz
 **Data:** https://cdn.rawgit.com/RhoInc/viz-library/master/examples/0000-sample-data/ChickWeight.csv
 
 **Code:** 0001-density-lattice.R
+
+**Results:** 0001-density-lattice.png
 
 **Tags:** density plot, lattice, r, groups, means, annotated, faceted  
 
