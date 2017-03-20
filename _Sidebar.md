@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-[**Example Format**](Example Format)
+[**Example Format**](https://github.com/RhoInc/viz-library/wiki/Example-Format)
 
 [**Build Process**](Build Process)
 
