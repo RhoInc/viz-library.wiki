@@ -2,9 +2,9 @@
 
 [**Example Format**](https://github.com/RhoInc/viz-library/wiki/Example-Format)
 
-[**Build Process**](Build Process)
+[**Build Process**](https://github.com/RhoInc/viz-library/wiki/Build-Process)
 
 **Creating Figures** - needs updates 
-- [Creating R Figures](Creating a New R Figure)
-- [Creating Other Figures](Creating a New Figures)
+- [Creating R Figures](https://github.com/RhoInc/viz-library/wiki/Creating-a-New-R-Figure)
+- [Creating Other Figures](https://github.com/RhoInc/viz-library/wiki/Creating-a-New-Figure)
 
