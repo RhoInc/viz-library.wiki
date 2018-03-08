@@ -1,6 +1,6 @@
 # Overview
 
-The purpose of this library is to [showcase examples of statistical graphics created at Rho](https://rhoinc.github.io/viz-library/).  All Rho employees are welcome and encouraged to contribute.  Please contact [rho graphics](mailto:graphics@rhoworld.com) if you would like to get involved. 
+The purpose of this library is to showcase [examples of statistical graphics created at Rho](https://rhoinc.github.io/viz-library/).  All Rho employees are welcome and encouraged to contribute.  Please contact [rho graphics](mailto:graphics@rhoworld.com) if you would like to get involved. 
 
 Examples are fully reproducible, organized by programming language, and named based on plot type and plotting library.  
 
