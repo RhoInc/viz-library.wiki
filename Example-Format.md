@@ -1,66 +1,41 @@
-#Overview
-Requirements for each of the 5 components of an example is provided below. 
+# Overview
 
-#Example Requirements
+Creating a viz-library example is straight forward. Just save your visualization as a webpage (`.html`) or an image (`.jpg`, `.jpeg` or `.png`) and then create a `package.json` that describes the key components of the visualization. 
 
-## README.md
+# package.json specifications
 
-The readme.md file has the most strict requirements. Readme.md files in each example folder are required to use the header template described below. Additional information can be added beneath the header at the example owner's discretion. The standard header facilitates the automatic creation of the [index page](https://rhoinc.github.io/viz-library/) that allows users to browse all examples with filters on language, library, etc. 
+Each example folder should have a [package.json](https://docs.npmjs.com/files/package.json) file which is  used to format the header for the example when the viz-library website is created (via `npm run build`). The parameters for the `package.json` used in the process are:
 
-The readme is also used to automatically create an `index.html` file for each example. **This will overwrite an existing `index.html` file.** If you do *not* want the `index.html` file to be automatically created, just put the following line somewhere in the readme.md: `[comment]: <> (---NO AUTO INDEX---)`.
+- [homepage](https://docs.npmjs.com/files/package.json#main) *(required)* - The path to your example that they user should see when the page is loaded. This can be an image or an html file.
+- [main](https://docs.npmjs.com/files/package.json#main) *(required)*: The path the script that created your working example. Most typically an R or js file in our case. 
+- [name](https://docs.npmjs.com/files/package.json#name) *(required)* - A short name for your example
+- [version](https://docs.npmjs.com/files/package.json#version) *(required)* - use semantic versioning for each example. 
+- label - A nicely formatted version of `name` above (e.g. "simple-barchart" -> "Simple Barchart"). *Note that this is a custom field that isn't in the npm package.json spec*
+- [license](https://docs.npmjs.com/files/package.json#people-fields-a)
+- [author](https://docs.npmjs.com/files/package.json#people-fields-author-contributors) 
+- [description](https://docs.npmjs.com/files/package.json#description)
+- [keywords](https://docs.npmjs.com/files/package.json#keywords) - include the programming language(s) (e.g. "R" or "js") 
+- [dependencies](https://docs.npmjs.com/files/package.json#dependencies) - Links to any npm packages used to create the example
+- rDependencies - References to any r packages used to create the example.  *Note that this is a custom field that isn't in the npm package.json spec, but follows the typical name:version format for npm dependencies.*
+- dataDependencies - Array to data files used to create the example.  *Note that this is a custom field that isn't in the npm package.json spec, but uses a simple array of data paths instead of the typical name:version format for npm dependencies.*
 
-There are 7 fields in the standard README.md header for a given example: 
+# Example package.json
 
-1. Title - Name of the example.
-2. Languages - Programming languages used.
-3. Libraries - Primary libraries used.
-4. Description - Short description.
-7. Tags - comma-separated list of tags. 
-5. Data - location of the data file. 
-6. Code - comma-separated list of source code files.
-7. Results - location of the results file.
-
-For example, here is the header for [project 0001](https://github.com/RhoInc/viz-library/blob/master/examples/0001-density-lattice/README.md)
-
-```md
-
-**Title:** Density Plot 
-
-**Languages:** R
-
-**Libraries:** lattice
-
-**Description:** Customized density plot created using lattice combining paneling, grouping, custom annotations and some simple data manipulation.
-
-**Data:** https://cdn.rawgit.com/RhoInc/viz-library/master/examples/0000-sample-data/ChickWeight.csv
-
-**Code:** 0001-density-lattice.R
-
-**Results:** 0001-density-lattice.png
-
-**Tags:** density plot, lattice, r, groups, means, annotated, faceted  
-
-[comment]: <> (---END OF HEADER---)
-
+A typical `pacakge.json` for an example might look like this: 
 ```
-
-Example creators can add more markdown content describing the chart after `[comment]: <> (---END OF HEADER---)` line. 
-
-## Example output
-
-A single file providing the output for the example should be provided by the user. The file can be either a webpage (`example.html`) or an image (`example.png`). 
-
-## Code
-
-A single file containing the code to create the example should be saved in the folder. For now, there are no naming requirements, the library, just looks for a the first file with one of the following extensions:
-- r
-- js
-- sas
-
-##index.html
-
-A file pulling together all of the details about an example including the readme description, example output and code. Can be compiled by the example owner (just put `Generate Index: false` in the readme header) or created automatically when [building]() the viz library pages. 
-
-##thumbnail.jpg
-
-A 200x100 pixel thumbnail for the examples home page. Will be created automatically an image file (.png or .jpg) exists and `thumbnail.png` does not. 
+{
+  "homepage":"./example.html",
+  "main": "simpleBarChart.js",
+  "name": "simple-barchart-webcharts",
+  "version": "1.0.0",
+  "description": "This is a simple bar chart showing counts of medals won by country at the 2012 summer Olympics. Made with Webcharts.",
+  "author": "Rho, Inc.",
+  "license": "MIT",
+  "keywords":["javascript","interactive","bar chart"],
+  "dependencies": {
+    "d3": "~3",
+    "webcharts":"~1"
+  },
+  "dataDependecies":["./OlympicMedals2012.csv"]
+}
+```
